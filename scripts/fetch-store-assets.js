@@ -68,7 +68,12 @@ async function main() {
   }
 }
 
-main().catch((error) => {
+const campaignIndex = process.argv.indexOf('--campaign');
+const run = campaignIndex >= 0
+  ? () => import('./fetch-store-catalog.js').then(module => module.fetchCampaignAssets(process.argv[campaignIndex + 1]))
+  : main;
+
+run().catch((error) => {
   console.error(error);
   process.exit(1);
 });

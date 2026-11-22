@@ -8,6 +8,9 @@
     "validate:keirounohi": "node scripts/validate-keirounohi.js",
     "validate:airport-popup": "node scripts/validate-airport-popup.js",
     "validate:ming-popup": "node scripts/validate-ming-popup.js",
-    "serve": "python3 -m http.server 8080 --directory ."
+    "serve": "python3 -m http.server 8080 --directory .",
+    "build:oseibo": "node scripts/build-oseibo.js",
+    "validate:oseibo": "node scripts/validate-oseibo.js",
+    "fetch:oseibo-assets": "node scripts/fetch-store-assets.js --campaign oseibo_2026"
   }
 }

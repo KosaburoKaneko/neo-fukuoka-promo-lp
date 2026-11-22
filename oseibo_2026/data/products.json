@@ -1,0 +1,171 @@
+{
+  "source": "https://store.neo-fukuoka.jp/",
+  "verifiedAt": "2026-11-22",
+  "verification": "公式ページを参照。既存の公式取得画像を再利用。直接再取得はHTTP 429のため未完了。",
+  "products": [
+    {
+      "id": "giftset",
+      "name": "〖ギフト用〗選べる3本ギフトセット（専用ボックス・食べ方カード付）",
+      "shortName": "ギフト用 選べる3本ギフトセット",
+      "url": "https://store.neo-fukuoka.jp/items/134228204",
+      "price": "3,216円〜",
+      "content": "75g瓶 × 3本（選択式）",
+      "imageUrl": "https://baseec-img-mng.akamaized.net/images/item/origin/128d09bf58b069c8f0dd512fdbab2bba.png?imformat=generic",
+      "localImagePath": "assets/images/giftset.png",
+      "campaigns": [
+        "oseibo_2026"
+      ],
+      "ctaId": "product_card_giftset",
+      "source": "https://store.neo-fukuoka.jp/items/134228204",
+      "verifiedAt": "2026-11-22",
+      "assetStatus": "official-existing",
+      "priceYen": 3216,
+      "priceNote": "税込・ギフトボックス代込／送料別",
+      "motsunabeSurchargeYen": 18
+    },
+    {
+      "id": "neo",
+      "name": "ネオ柚子胡椒3本セット",
+      "shortName": "ネオ柚子胡椒3本セット",
+      "url": "https://store.neo-fukuoka.jp/items/98718140",
+      "price": "¥2,916",
+      "content": "75g瓶 × 3本",
+      "imageUrl": "https://baseec-img-mng.akamaized.net/images/item/origin/85b38bb9aa09cc6399ad5ac405ab2d8e.png?imformat=generic",
+      "localImagePath": "assets/images/neo-yuzu-gosho-3set.png",
+      "campaigns": [
+        "oseibo_2026"
+      ],
+      "ctaId": "product_card_neo",
+      "source": "https://store.neo-fukuoka.jp/items/98718140",
+      "verifiedAt": "2026-11-22",
+      "assetStatus": "official-existing",
+      "priceYen": null
+    },
+    {
+      "id": "spicy",
+      "name": "激辛ネオ柚子胡椒3本セット",
+      "shortName": "激辛ネオ柚子胡椒3本セット",
+      "url": "https://store.neo-fukuoka.jp/items/98720788",
+      "price": "¥2,916",
+      "content": "75g瓶 × 3本",
+      "imageUrl": "https://baseec-img-mng.akamaized.net/images/item/origin/8e3ae579c0a8a83717a476a71b85e296.png?imformat=generic",
+      "localImagePath": "assets/images/spicy-neo-yuzu-gosho-3set.png",
+      "campaigns": [
+        "oseibo_2026"
+      ],
+      "ctaId": "product_card_spicy",
+      "source": "https://store.neo-fukuoka.jp/items/98720788",
+      "verifiedAt": "2026-11-22",
+      "assetStatus": "official-existing",
+      "priceYen": null
+    },
+    {
+      "id": "motsunabe",
+      "name": "ごはんにかけるもつ鍋醤油味 3本セット",
+      "shortName": "ごはんにかけるもつ鍋醤油味 3本セット",
+      "url": "https://store.neo-fukuoka.jp/items/127368788",
+      "price": "¥2,970",
+      "content": "75g瓶 × 3本",
+      "imageUrl": "https://baseec-img-mng.akamaized.net/images/item/origin/ea20146c918da213b50cf71c8df079f5.png?imformat=generic",
+      "localImagePath": "assets/images/motsunabe-shoyu-3set.png",
+      "campaigns": [
+        "oseibo_2026"
+      ],
+      "ctaId": "product_card_motsunabe",
+      "source": "https://store.neo-fukuoka.jp/items/127368788",
+      "verifiedAt": "2026-11-22",
+      "assetStatus": "official-existing",
+      "priceYen": null
+    }
+  ],
+  "supportImages": [
+    {
+      "id": "pork-shabu",
+      "label": "豚しゃぶ",
+      "status": "provided",
+      "imageUrl": null,
+      "localImagePath": "assets/images/pork-shabu.jpg",
+      "source": "ユーザーがプロジェクト内に配置",
+      "originalLocalPath": "assets/images/ネオ柚子胡椒-豚しゃぶ.jpeg",
+      "width": 1500,
+      "height": 1120
+    },
+    {
+      "id": "salmon-foil",
+      "label": "鮭ときのこのホイル焼き",
+      "status": "provided",
+      "imageUrl": null,
+      "localImagePath": "assets/images/salmon-foil.jpg",
+      "source": "ユーザーがプロジェクト内に配置",
+      "originalLocalPath": "assets/images/ネオ柚子胡椒-鮭とキノコのホイル焼き.jpeg",
+      "width": 1500,
+      "height": 1006
+    },
+    {
+      "id": "meat-pasta",
+      "label": "ミートソースパスタ",
+      "status": "provided",
+      "imageUrl": null,
+      "localImagePath": "assets/images/meat-pasta.jpg",
+      "source": "ユーザーがプロジェクト内に配置",
+      "originalLocalPath": "assets/images/激辛ネオ柚子胡椒-ミートパスタ.jpeg",
+      "width": 1500,
+      "height": 1006
+    },
+    {
+      "id": "meat-doria",
+      "label": "ミートドリア",
+      "status": "provided",
+      "imageUrl": null,
+      "localImagePath": "assets/images/meat-doria.jpg",
+      "source": "ユーザーがプロジェクト内に配置",
+      "originalLocalPath": "assets/images/激辛ネオ柚子胡椒-ミートドリア.jpeg",
+      "width": 1500,
+      "height": 1006
+    },
+    {
+      "id": "egg-rice",
+      "label": "卵かけごはん",
+      "status": "provided",
+      "imageUrl": null,
+      "localImagePath": "assets/images/egg-rice.jpg",
+      "source": "ユーザーがプロジェクト内に配置",
+      "originalLocalPath": "assets/images/ごはんにかけるもつ鍋-卵かけごはん.jpg",
+      "width": 1500,
+      "height": 1002
+    },
+    {
+      "id": "zosui",
+      "label": "寄せ鍋の締めの卵雑炊",
+      "status": "provided",
+      "imageUrl": null,
+      "localImagePath": "assets/images/zosui.jpg",
+      "source": "ユーザーがプロジェクト内に配置",
+      "originalLocalPath": "assets/images/ごはんにかけるもつ鍋-鍋のシメの雑炊.jpeg",
+      "width": 1500,
+      "height": 1006
+    },
+    {
+      "id": "food-card",
+      "label": "食べ方カード",
+      "status": "provided",
+      "imageUrl": null,
+      "localImagePath": "assets/images/food-card.jpg",
+      "source": "ユーザーがプロジェクト内に配置",
+      "originalLocalPath": "assets/images/組み合わせカード.png",
+      "width": 1500,
+      "height": 1002
+    },
+    {
+      "id": "noshi",
+      "label": "のし付きボックス",
+      "status": "provided",
+      "imageUrl": null,
+      "localImagePath": "assets/images/noshi-oseibo.jpg",
+      "source": "ユーザーがプロジェクト内に配置",
+      "originalLocalPath": "assets/images/のし.png",
+      "width": 1500,
+      "height": 1060
+    }
+  ]
+}

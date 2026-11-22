@@ -31,12 +31,17 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
+      - name: Validate Oseibo LP
+        run: node scripts/validate-oseibo.js
+
       - name: Prepare Pages artifact
         run: |
           mkdir -p dist/ochugen_2026
           mkdir -p dist/hakata_ming_popup_2026
+          mkdir -p dist/oseibo_2026
           cp -R neo-fukuoka-promo-lp/. dist/ochugen_2026/
           cp -R hakata_ming_popup_2026/. dist/hakata_ming_popup_2026/
+          cp -R oseibo_2026/. dist/oseibo_2026/
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

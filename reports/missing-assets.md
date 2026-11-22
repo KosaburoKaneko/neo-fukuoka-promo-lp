@@ -1,5 +1,26 @@
 # 不足画像リスト
 
+## お歳暮LP 2026
+
+現在：ユーザー提供の料理6品・組み合わせカード・のしの計8素材を配置済み。お歳暮LPのプレースホルダーは0枠です。以下は当初の必要素材と配置先の記録です。
+
+| 対象 | 必要セクション | 画像枠ID・予定保存先 |
+| --- | --- | --- |
+| ネオ柚子胡椒／豚しゃぶ | 商品別の食べ方 | pork-shabu / oseibo_2026/assets/images/pork-shabu.jpg |
+| ネオ柚子胡椒／鮭ときのこのホイル焼き | 商品別の食べ方 | salmon-foil / oseibo_2026/assets/images/salmon-foil.jpg |
+| 激辛／ミートソースパスタ | 商品別の食べ方 | meat-pasta / oseibo_2026/assets/images/meat-pasta.jpg |
+| 激辛／ミートドリア | 商品別の食べ方 | meat-doria / oseibo_2026/assets/images/meat-doria.jpg |
+| もつ鍋醤油味／卵かけごはん | 商品別の食べ方 | egg-rice / oseibo_2026/assets/images/egg-rice.jpg |
+| もつ鍋醤油味／寄せ鍋の締めの卵雑炊 | 商品別の食べ方 | zosui / oseibo_2026/assets/images/zosui.jpg |
+| 食べ方カード実物 | ギフト仕様 | food-card / oseibo_2026/assets/images/food-card.jpg |
+| のし付きボックス | ギフト仕様 | noshi / oseibo_2026/assets/images/noshi.jpg |
+
+取得元候補は公式トップ https://store.neo-fukuoka.jp/ とギフト商品 https://store.neo-fukuoka.jp/items/134228204 。上記8枠はユーザー提供素材で解消しました。元の日本語ファイル名を保持し、英数字名のWeb用JPEG（最大辺1500px）を生成しています。のしは提供後に「御歳暮」の見本へ更新済みです。表書きを商品ページで選べる旨を掲載しています。
+
+ギフトセットと3商品の写真は既存の公式取得ファイルをコピーし、出典URLを `oseibo_2026/data/products.json` に記録。商品別写真は単品ではなく同じ味の3本セットのため、その旨を画面に明記しています。箱と3本の写真は既存素材を使用できますが、別の写真が届いた場合は差し替え可能です。
+
+2026年11月22日：公式商品ページへのcurlによる直接再取得はHTTP 429で失敗。公式ページはWeb参照で確認し、素材本体は既存の公式取得分を再利用しました。自動再取得スクリプトは追加済みですが、外部サービスへの実通信の成功は未確認です。動的ロードで取得できない項目は欠損として記録する設計です。
+
 ## 博多駅 マイング広場ポップアップ 2026
 
 - 今回の売場写真: 提供済みの `popup_space.HEIC` をWeb用JPEGに変換し、商品と売場の掲示が見える4:3でクロップして掲載。
