@@ -4,7 +4,9 @@
 
 福岡空港 国内線旅客ターミナルビル 2Fで、12月2日(水)〜12月31日(木)の9:00〜19:00に開催します。9月版のデザインと開催内容を引き継ぎ、期間の表記と計測用キャンペーン名を更新しました。
 
-- 公開URL https://lp.neo-fukuoka.jp/fukuoka_airport_popup_2026/
+- LPディレクトリ `fukuoka_airport_popup_2026_12/`
+- 公開URL https://lp.neo-fukuoka.jp/fukuoka_airport_popup_2026_12/
+- 旧URL `/fukuoka_airport_popup_2026/` は12月版の新URLへ転送します。
 - 検証 `npm run validate:airport-popup`
 
 ## お歳暮LP 2026 外部確認用公開
@@ -40,7 +42,7 @@ UTMは流入値を優先して商品リンクに引き継ぎ、CTA位置は別�
 
 ローカル確認は `npm run serve` を実行し、`http://localhost:8080/hakata_ming_popup_2026/` を開いてください。
 
-9月の福岡空港版と敬老の日版は、それぞれ `archive/fukuoka_airport_popup_2026/` と `archive/keirounohi_2026/` に保存しています。アーカイブはGitHub Pagesの公開対象外です。過去版の検証は `npm run validate:airport-popup -- --archive` と `npm run validate:keirounohi` で実行できます。
+9月の福岡空港版と敬老の日版は、それぞれ `archive/fukuoka_airport_popup_2026_09/` と `archive/keirounohi_2026/` に保存しています。アーカイブはGitHub Pagesの公開対象外です。過去版の検証は `npm run validate:airport-popup -- --archive` と `npm run validate:keirounohi` で実行できます。
 
 ## 概要
 

@@ -43,10 +43,12 @@ jobs:
           mkdir -p dist/hakata_ming_popup_2026
           mkdir -p dist/oseibo_2026
           mkdir -p dist/fukuoka_airport_popup_2026
+          mkdir -p dist/fukuoka_airport_popup_2026_12
           cp -R neo-fukuoka-promo-lp/. dist/ochugen_2026/
           cp -R hakata_ming_popup_2026/. dist/hakata_ming_popup_2026/
           cp -R oseibo_2026/. dist/oseibo_2026/
-          cp -R fukuoka_airport_popup_2026/. dist/fukuoka_airport_popup_2026/
+          cp -R fukuoka_airport_popup_2026_12/. dist/fukuoka_airport_popup_2026_12/
+          cp .github/pages-redirects/fukuoka-airport-2026.html dist/fukuoka_airport_popup_2026/index.html
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

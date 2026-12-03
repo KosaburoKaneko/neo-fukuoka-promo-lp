@@ -6,6 +6,6 @@
 - ACCESS写真は提供された `popup_space.HEIC` をJPEG化し、瓶と掲示が見える4:3にクロップして掲載。過去会場の注記を削除。canonical・OGP URLを新公開URLに設定。
 - 組み合わせ紹介のネオ柚子胡椒は、提供された `neoyuzugosho-gyoza.png` で餃子との組み合わせに変更。紹介文は維持。
 - 計測用デフォルトキャンペーンはJSONから読み込み、流入UTMを優先。
-- 福岡空港版は `archive/fukuoka_airport_popup_2026/`、敬老の日版は `archive/keirounohi_2026/` に移動。アーカイブは非公開とし、過去版の検証スクリプトは移動先を参照。
+- 福岡空港9月版は `archive/fukuoka_airport_popup_2026_09/`、敬老の日版は `archive/keirounohi_2026/` に保存。アーカイブは非公開とし、過去版の検証スクリプトは保存先を参照。
 - GitHub Pagesはお中元版とマイング版を公開対象とする。旧2ページのURLは公開終了し、転送ページは追加しない。
 - 公開予定URL: https://lp.neo-fukuoka.jp/hakata_ming_popup_2026/

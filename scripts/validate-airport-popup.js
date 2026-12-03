@@ -2,7 +2,7 @@ import { readFileSync, existsSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 
 const archived = process.argv.includes("--archive");
-const root = resolve(archived ? "archive/fukuoka_airport_popup_2026" : "fukuoka_airport_popup_2026");
+const root = resolve(archived ? "archive/fukuoka_airport_popup_2026_09" : "fukuoka_airport_popup_2026_12");
 const htmlPath = resolve(root, "index.html");
 const html = readFileSync(htmlPath, "utf8");
 const campaign = JSON.parse(readFileSync(resolve(root, "data/campaign.json"), "utf8"));
