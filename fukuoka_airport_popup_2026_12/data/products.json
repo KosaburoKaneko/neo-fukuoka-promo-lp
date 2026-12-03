@@ -7,7 +7,7 @@
       "label": "01 / ORIGINAL",
       "localImagePath": "assets/images/product-original.jpg",
       "description": "柚子胡椒に、にんにく・ごま油・ネギ油などを合わせた、ネオフクオカの定番調味料。",
-      "pairings": ["ごはん", "餃子", "ラーメン", "そうめん", "焼肉"]
+      "pairings": ["ごはん", "餃子", "ラーメン", "そうめん"]
     },
     {
       "id": "spicy_neo_yuzu_gosho",
@@ -15,7 +15,7 @@
       "label": "02 / EXTRA HOT",
       "localImagePath": "assets/images/product-extra-hot.jpg",
       "description": "ネオ柚子胡椒のおいしさをベースに、しっかりとした辛さを楽しめる激辛タイプ。",
-      "pairings": ["ラーメン", "餃子", "カレー", "焼肉", "ピザ"]
+      "pairings": ["ラーメン", "餃子", "カレー", "ピザ"]
     },
     {
       "id": "kakeru_motsunabe_shoyu",
