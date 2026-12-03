@@ -1,5 +1,12 @@
 # ネオフクオカ 公式オンラインストア販促LP制作プロジェクト
 
+## 福岡空港ポップアップ 2026年12月
+
+福岡空港 国内線旅客ターミナルビル 2Fで、12月2日(水)〜12月31日(木)の9:00〜19:00に開催します。9月版のデザインと開催内容を引き継ぎ、期間の表記と計測用キャンペーン名を更新しました。
+
+- 公開URL https://lp.neo-fukuoka.jp/fukuoka_airport_popup_2026/
+- 検証 `npm run validate:airport-popup`
+
 ## お歳暮LP 2026 外部確認用公開
 
 「甘くないお歳暮」をテーマにした独立LPを `oseibo_2026/` に作成しました。公開希望日は12月1日、終了日は12月15日を仮予定としています。終了日時は未確定で、自動非公開は行いません。Meta広告の既存顧客向け配信を想定しています。
@@ -33,7 +40,7 @@ UTMは流入値を優先して商品リンクに引き継ぎ、CTA位置は別�
 
 ローカル確認は `npm run serve` を実行し、`http://localhost:8080/hakata_ming_popup_2026/` を開いてください。
 
-福岡空港版と敬老の日版は、それぞれ `archive/fukuoka_airport_popup_2026/` と `archive/keirounohi_2026/` に保存しています。アーカイブはGitHub Pagesの公開対象外です。過去版の検証は `npm run validate:airport-popup` と `npm run validate:keirounohi` で実行できます。
+9月の福岡空港版と敬老の日版は、それぞれ `archive/fukuoka_airport_popup_2026/` と `archive/keirounohi_2026/` に保存しています。アーカイブはGitHub Pagesの公開対象外です。過去版の検証は `npm run validate:airport-popup -- --archive` と `npm run validate:keirounohi` で実行できます。
 
 ## 概要
 
@@ -118,7 +125,7 @@ fathersday_2026/
 keirounohi_2026/
 ```
 
-公開対象はお中元LPとマイングLPです。GitHub Pagesのデプロイ時に各ディレクトリを `dist/` へコピーします。終了した福岡空港版と敬老の日版は元のディレクトリ名を維持して `archive/` 配下へ移動済みです。HTML・CSS・JavaScript・データ・画像をまとめて保存し、過去版の再確認ができるよう相対パスを維持しています。
+GitHub Pagesのデプロイ時に、公開対象のお中元・マイング・お歳暮・12月の福岡空港LPを `dist/` へコピーします。9月の福岡空港版と敬老の日版は `archive/` 配下に保存しています。
 
 ## 推奨ディレクトリ構成
 
