@@ -270,6 +270,15 @@ h1, h2, h3 { line-height: 1.38; letter-spacing: 0.035em; }
 .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .65s ease, transform .65s ease; }
 .js .reveal.is-visible { opacity: 1; transform: none; }
 
+@media (320px <= width < 720px) {
+  .hero-title-line { white-space: nowrap; letter-spacing: 0; }
+}
+
+@media (320px <= width < 362px) {
+  .hero h1 { margin-inline: -12px; }
+  .hero-title-line { letter-spacing: clamp(-.06em, calc((100vw - 338px) / 10), 0em); }
+}
+
 @media (min-width: 720px) {
   :root { --wrap: min(100% - 64px, 1160px); }
   .section { padding: 110px 0; }
